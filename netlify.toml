@@ -1,0 +1,9 @@
+[[redirects]]
+  from = "/"
+  to = "/snaptest-v27.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/snaptest-v27.html"
+  status = 200
